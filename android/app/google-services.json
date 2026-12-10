@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "488878348490",
+    "project_id": "remoteward-feedback-app-19ed1",
+    "storage_bucket": "remoteward-feedback-app-19ed1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:488878348490:android:7a80957ce99b28fd403c33",
+        "android_client_info": {
+          "package_name": "com.example.remoteward_feedback_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "488878348490-ltpu2be06po5cqtdq6l86s05dn6ngppa.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.remoteward_feedback_app",
+            "certificate_hash": "5bb15959c10038ea325b0bda32513fee13a45cd9"
+          }
+        },
+        {
+          "client_id": "488878348490-ac6q46lu23355upk9jnjcmr1ck4r94kc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDH-BuYKXUQwIAKWdPfyri-KQewC7xEMTU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "488878348490-ac6q46lu23355upk9jnjcmr1ck4r94kc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
